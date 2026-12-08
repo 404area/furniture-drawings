@@ -19,3 +19,15 @@
 - [确认图 PDF](2026-12-06-wantiao/wan_tiao_views.pdf) / [确认图 PNG](2026-12-06-wantiao/wan_tiao_views.png)
 
 DXF 为云熙 2018 异形导入格式：图层 0，thickness 5，R2000，mm，GBK，闭合 LWPOLYLINE + bulge 真圆弧，仅切割线。
+
+## 2026-12-08 圆环（两种）
+板厚 12，整环一体切割，中间圆板不要，花色不限。
+圆环 A：圆环-Ø760×15（外径 760 / 内径 730）×1；圆环 B：圆环-Ø690×15（外径 690 / 内径 660）×1，合计 2 个。
+
+- [DXF 圆环 A Ø760×15](2026-12-08-yuanhuan/yuanhuan_A_760x15.dxf)
+- [DXF 圆环 B Ø690×15](2026-12-08-yuanhuan/yuanhuan_B_690x15.dxf)
+- [板件清单 xlsx](2026-12-08-yuanhuan/yuanhuan_parts.xlsx) / [csv](2026-12-08-yuanhuan/yuanhuan_parts.csv)
+- [确认图 PDF（3 页：A 详图 / B 详图 / 总览）](2026-12-08-yuanhuan/yuanhuan_views.pdf) / [总览 PNG](2026-12-08-yuanhuan/yuanhuan_views.png)
+- [A 详图 PNG](2026-12-08-yuanhuan/yuanhuan_A_760.png) / [B 详图 PNG](2026-12-08-yuanhuan/yuanhuan_B_690.png)
+
+DXF 为云熙 2018 异形导入格式：图层 0，thickness 12，R2000，mm，GBK，每个圆为一条闭合 LWPOLYLINE（两段半圆 bulge=1），仅切割线。
