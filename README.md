@@ -31,3 +31,15 @@ DXF 为云熙 2018 异形导入格式：图层 0，thickness 5，R2000，mm，GB
 - [A 详图 PNG](2026-12-08-yuanhuan/yuanhuan_A_760.png) / [B 详图 PNG](2026-12-08-yuanhuan/yuanhuan_B_690.png)
 
 DXF 为云熙 2018 异形导入格式：图层 0，thickness 12，R2000，mm，GBK，每个圆为一条闭合 LWPOLYLINE（两段半圆 bulge=1），仅切割线。
+
+## 2026-12-14 L 形花格弯条（三种）
+板厚 5，内侧半径统一 R160，直线段 50 按内侧边量，花色不限。
+弯条L-25（条宽 25，外侧 R185）×6，独立使用；弯条L-20（条宽 20，外侧 R180）×6，装在 7.5 下方、内侧对齐；弯条L-7.5（条宽 7.5，外侧 R167.5）×28，贴房顶、内侧对齐。合计 40 个。
+
+- [DXF 弯条L-25](2026-12-14-lxing-huage/弯条L-25.dxf)
+- [DXF 弯条L-20](2026-12-14-lxing-huage/弯条L-20.dxf)
+- [DXF 弯条L-7.5](2026-12-14-lxing-huage/弯条L-7.5.dxf)
+- [板件清单 xlsx](2026-12-14-lxing-huage/板件清单.xlsx) / [csv](2026-12-14-lxing-huage/板件清单.csv)
+- [确认图 PDF（4 页：三种详图 + 总览）](2026-12-14-lxing-huage/lxing_views.pdf) / [总览 PNG](2026-12-14-lxing-huage/lxing_overview.png)
+
+DXF 为云熙 2018 异形导入格式：图层 0，thickness 5，R2000，mm，GBK，每片一条闭合 LWPOLYLINE，90° 圆弧为 bulge=±0.41421356 真圆弧，仅切割线。
